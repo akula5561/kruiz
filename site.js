@@ -1,4 +1,17 @@
-// Фильтры каталога включаются только при доступном JavaScript.
+// Возврат использует историю вкладки, а не якорь в начале каталога.
+(() => {
+  const back = document.querySelector('.catalog-return');
+  // Работает и при локальном открытии файлов, где referrer может отсутствовать.
+  // У отдельно открытой страницы без истории остаётся обычная ссылка в каталог.
+  if (!back || history.length < 2) return;
+  back.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.back();
+  });
+})();
+
+// Фильтр и положение карточки сохраняются в конкретной записи истории.
 (() => {
   const toolbar = document.querySelector('.tour-toolbar');
   if (!toolbar) return;
@@ -6,16 +19,47 @@
   const cards = [...document.querySelectorAll('#tour-grid .card')];
   const count = toolbar.querySelector('.tour-count');
   toolbar.hidden = false;
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const category = button.dataset.filter;
-    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  const applyFilter = category => {
+    if (!buttons.some(button => button.dataset.filter === category)) category = 'all';
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.filter === category)));
     let visible = 0;
     cards.forEach(card => {
       card.hidden = category !== 'all' && card.dataset.category !== category;
       if (!card.hidden) visible++;
     });
     count.textContent = `Маршрутов: ${visible}`;
+  };
+  buttons.forEach(button => button.addEventListener('click', () => applyFilter(button.dataset.filter)));
+
+  cards.forEach(card => card.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const position = {
+      filter: toolbar.querySelector('[aria-pressed="true"]').dataset.filter,
+      href: card.getAttribute('href'),
+      offset: card.getBoundingClientRect().top,
+      scrollY: window.scrollY,
+    };
+    history.replaceState({ ...history.state, kruizCatalog: position }, '', location.href);
   }));
+
+  const restore = async () => {
+    const saved = history.state?.kruizCatalog;
+    if (!saved) return;
+    applyFilter(saved.filter);
+    const card = cards.find(item => item.getAttribute('href') === saved.href);
+    await document.fonts.ready;
+    requestAnimationFrame(() => {
+      const top = card && !card.hidden
+        ? window.scrollY + card.getBoundingClientRect().top - saved.offset
+        : saved.scrollY;
+      window.scrollTo({ top, behavior: 'instant' });
+      card?.focus({ preventScroll: true });
+    });
+  };
+  window.addEventListener('pageshow', event => {
+    const navigation = performance.getEntriesByType('navigation')[0];
+    if (event.persisted || navigation?.type === 'back_forward') restore();
+  });
 })();
 
 // Яндекс.Метрика, цели на кнопки связи и плашка про cookie
