@@ -5,40 +5,39 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net; style-src 'self'; img-src 'self' data: https://mc.yandex.ru https://mc.yandex.com; font-src 'self'; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com; frame-src blob: https://mc.yandex.ru https://mc.yandex.com; child-src blob: https://mc.yandex.ru https://mc.yandex.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0e222e">
+<meta name="theme-color" content="#292b28">
 <title>Экскурсии из Кисловодска и КМВ на внедорожниках и минивэнах — ТК «Круиз»</title>
 <meta name="description" content="Однодневные экскурсии на внедорожниках и минивэнах из Кисловодска, Пятигорска, Ессентуков, Железноводска и Минеральных Вод: Бермамыт, Джилы-Су, Домбай, Эльбрус, Верхняя Балкария, Кармадон, Дигория, Ингушетия, Грозный.">
-<link rel="preload" href="fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="images/favicon.png?v=2">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" as="image" href="images/elbrus-sunrise.webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
 <header class="site-header">
   <div class="wrap nav-bar">
-    <a class="logo" href="index.html"><img src="images/logo.png?v=2" alt="" width="60" height="52"><span><b>КРУИЗ</b><small>Экскурсии из КМВ</small></span></a>
-    <nav class="nav" aria-label="Основное меню"><a href="#tours">Экскурсии</a><a href="#info">Полезное</a><a href="#order">Как заказать</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+    <a class="logo" href="index.html"><span class="wordmark">Круиз<svg viewBox="0 0 140 18" fill="none" aria-hidden="true"><path d="M3 9c46 22 85-22 134-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></a>
+    <nav class="nav" aria-label="Основное меню"><a href="#tours">Экскурсии</a><a href="#about">О нас</a><a href="#contacts">Контакты</a></nav>
     <a class="btn btn-primary header-call" href="tel:+79654765171" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>+7 965 476-51-71</span></a>
   </div>
 </header>
 
 <main>
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-image" src="images/elbrus-sunrise.webp" alt="" width="1672" height="941" fetchpriority="high">
     <div class="wrap hero-inner">
-      <span class="eyebrow">Кисловодск · Ессентуки · Пятигорск · Железноводск · Мин. Воды</span>
-      <h1>Однодневные экскурсии в&nbsp;горы <em>на&nbsp;внедорожниках и&nbsp;минивэнах</em></h1>
-      <p class="lead">Утром забираем от вашего отеля, вечером привозим обратно. Плато, водопады, ущелья и древние башни Кавказа за один день.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#tours">Выбрать экскурсию</a>
-        <a class="btn btn-ghost" href="tel:+79654765171"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Позвонить</a>
-      </div>
+      <h1 id="hero-title">Навстречу<br>горам</h1>
+      <div class="hero-actions"><a class="btn btn-cream" href="#tours">Выбрать экскурсию</a></div>
     </div>
-    <svg class="hero-mountains" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 300V170l120-70 90 50 160-120 130 100 90-60 170 130 110-70 140 90 120-80 110 60 100-40v190z" fill="#2f566b" opacity=".55"/>
-      <path d="M0 300V215l160-60 140 70 180-110 150 90 120-40 170 80 160-90 140 70 120-40 100 30v85z" fill="#3a6378" opacity=".65"/>
-      <path d="M0 300v-46l200-38 220 28 260-48 240 38 220-28 300 40v54z" fill="#f7f4ee"/>
-    </svg>
+    <div class="wrap hero-bottom"><p>Однодневные путешествия по Кавказу<br>на внедорожниках и минивэнах</p><span>Из Кисловодска и городов КМВ</span></div>
+  </section>
+
+  <section class="section intro" id="about">
+    <div class="wrap intro-layout">
+      <span class="eyebrow">Кавказ ближе, чем кажется</span>
+      <div><h2>Один день.<br>Впечатления надолго.</h2><p class="lead">Встретить рассвет над облаками, услышать шум водопадов и увидеть вершины, от которых захватывает дух. Мы покажем вам горы, в которые хочется возвращаться.</p><p class="intro-detail">Утром забираем от вашего отеля, вечером привозим обратно. Вы выбираете маршрут — мы заботимся о дороге.</p></div>
+    </div>
   </section>
 
   <div class="wrap stats">
@@ -53,74 +52,74 @@
   <section class="section" id="tours">
     <div class="wrap">
       <div class="section-head">
-        <div><span class="eyebrow">Маршруты</span><h2>Экскурсии</h2></div>
-        <p class="lead">Путешествия на внедорожниках и комфортных минивэнах — туда, куда не доедет автобус. Нажмите на карточку, чтобы узнать подробности.</p>
+        <div><span class="eyebrow">Найдите своё путешествие</span><h2>Куда отправимся?</h2></div>
+        <p class="lead">Плато над облаками, древние башни и горные озёра. 13 маршрутов — и каждый со своим характером.</p>
       </div>
       <div class="grid">
       <a class="card" href="tours/bermamyt.html">
         <div class="card-media"><img src="images/bermamyt/1-s.jpg" alt="Скалы-монахи на плато Бермамыт" width="640" height="480" loading="lazy"><span class="badge-price"><small>от</small> 4200 ₽</span></div>
         <div class="card-body"><h3>Плато Бермамыт</h3><p>Скалы-монахи, амфитеатр, мостик над пропастью, Карачаевский гранд-каньон, вид на Эльбрус.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 · 14:00 · 1:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 · 14:00 · 1:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/dzhily-su.html">
         <div class="card-media"><img src="images/dzhily-su/1-s.jpg?v=2" alt="Дорога к Джилы-Су с видом на Эльбрус" width="480" height="640" loading="lazy"><span class="badge-price">4200 ₽</span></div>
         <div class="card-body"><h3>Джилы-Су</h3><p>Плато Шаджатмаз, скалы «Аватары», белый нарзан, водопады Султан, Эмир, Каракая-Су (Шаокам), Кызыл-Су, купание в тёплом нарзане (+20 °C).</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 17:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 17:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/dzhily-su-zima.html">
         <div class="card-media"><img src="images/dzhily-su-zima/1-s.jpg" alt="Заснеженное ущелье по дороге к Джилы-Су" width="800" height="531" loading="lazy"><span class="badge-price">Цена уточняется</span></div>
         <div class="card-body"><h3>Джилы-Су зимой</h3><p>Зимняя дорога через заснеженные плато и перевалы, виды на Эльбрус.</p>
-          <div class="card-foot"><span class="chip">❄ Зимний сезон</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip">❄ Зимний сезон</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/dombay.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">4200 ₽</span></div>
         <div class="card-body"><h3>Домбай</h3><p>Река Улу-Муруджу, перевал Гум-Баши, Сырные пещеры, Шоанинский храм, озеро Кара-Кёль.</p>
-          <div class="card-foot"><span></span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span></span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/elbrus-gizhgit.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">4200 ₽</span></div>
         <div class="card-body"><h3>Эльбрус + Гижгит + Поляна нарзанов</h3><p>Озеро Гижгит, Поляна нарзанов, Приэльбрусье.</p>
-          <div class="card-foot"><span></span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span></span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/aktoprak.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">4500 ₽</span></div>
         <div class="card-body"><h3>Перевал Актопрак</h3><p>Озеро Гижгит, перевал, селение Эльтюбю, город мёртвых, Чегемские водопады.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>7:00 – 18:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>7:00 – 18:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/yazyk-trollya.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">5000 ₽</span></div>
         <div class="card-body"><h3>Язык Тролля + Верхняя Балкария</h3><p>Замок виноделов «Шато Эркен», Язык Тролля, крепость Жабо-Кала (замок Людоеда, XII–XIII вв.), водопад «Плачущая стена», Голубые озёра, Черекская теснина, село Кунним с башней Абаевых (Абай-Кала), термальные источники Аушигер.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:30 – 19:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:30 – 19:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/ullu-tau.html">
         <div class="card-media"><img src="images/ullu-tau/1-s.jpg" alt="Ледники Уллу-Тау над сосновым лесом" width="480" height="640" loading="lazy"><span class="badge-price">5000 ₽</span></div>
         <div class="card-body"><h3>Уллу-Тау (Мать-гора)</h3><p>Докторский перевал, долина реки Адыр-Су, альплагерь «Уллу-Тау», Серебряный источник, Камень желаний.</p>
-          <div class="card-foot"><span></span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span></span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/karmadon.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">5500 ₽</span></div>
         <div class="card-body"><h3>Кармадон (3 ущелья)</h3><p>Кармадонское и Куртатинское ущелья, Фиагдон, туннели, памятник жертвам схода ледника Колка, наскальная крепость Дзивгис, Аланский монастырь, Даргавс — город мёртвых.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/digoria.html">
         <div class="card-media"><img src="images/digoria/1-s.jpg" alt="Снежные вершины Дигории и долина с лошадьми" width="360" height="640" loading="lazy"><span class="badge-price">5500 ₽</span></div>
         <div class="card-body"><h3>Дигория + Галиат</h3><p>Дигорское ущелье, Порог Неба, ущелье Урух, Дигорские Альпы, водопады Галиат и Галдоридон (Жемчужный), музей Наны (Задалеск), замок Фрегат (X в.), памятник Уастырджи, башни, крепости, склепы.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/ingushetia.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">5500 ₽</span></div>
         <div class="card-body"><h3>Горная Ингушетия</h3><p>Башня Цуровых, башенные комплексы Эрзи и Эгикал, святилище Дялитэ, храм Тхаба-Ерды, перевал Цей-Лоам, Ассиновское ущелье, канатная дорога Армхи, Магас и Башня Согласия.</p>
-          <div class="card-foot"><span></span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span></span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/kanzhol.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">5500 ₽</span></div>
         <div class="card-body"><h3>Плато Канжол + озёра Шадхурей</h3><p>Выезд группами от 6 человек, по набору группы.</p>
-          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6:00 – 19:00</span><span class="more">Подробнее</span></div></div>
       </a>
       <a class="card" href="tours/grozny.html">
         <div class="card-media"><div class="ph">Фото скоро</div><span class="badge-price">6000 ₽</span></div>
         <div class="card-body"><h3>Грозный + Шали + Аргун</h3><p>Лестница в небо, Парк цветов, набережная Сунжи, мечеть «Сердце Чечни», Грозный-Сити (смотровая площадка на крыше небоскрёба), Аргун — мечеть «Сердце матери», обед в кафе национальной кухни, Шали — мечеть «Гордость мусульман».</p>
-          <div class="card-foot"><span></span><span class="more">Подробнее →</span></div></div>
+          <div class="card-foot"><span></span><span class="more">Подробнее</span></div></div>
       </a>
       </div>
       <p class="note-strip">Организуем индивидуальные экскурсии под вашу компанию — позвоните, подберём маршрут.</p>
@@ -177,7 +176,7 @@
 
   <section class="section contacts" id="contacts">
     <div class="wrap">
-      <div class="section-head"><div><span class="eyebrow">Связь</span><h2>Контакты</h2></div><p class="lead">Отвечаем ежедневно. Удобнее всего — написать в мессенджер.</p></div>
+      <div class="section-head"><div><span class="eyebrow">Связь</span><h2>Горы ждут.<br>Поехали с нами?</h2></div><p class="lead">Отвечаем ежедневно. Удобнее всего — написать в мессенджер.</p></div>
       <div class="contact-grid">
         <div class="contact-card">
           <a class="phone" href="tel:+79654765171">+7 965 476-51-71</a>

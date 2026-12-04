@@ -1,0 +1,7 @@
+Asset: elbrus-sunrise.webp
+Purpose: decorative homepage background, adapted from the user's design reference.
+Reference: https://chatgpt.com/s/p_0c744e661f28819190175f9a60ca1f53
+Tool: built-in ImageGen, image edit. WebP conversion: cwebp -q 87.
+
+Final prompt:
+Use case: precise-object-edit. Asset type: full-bleed website hero background, landscape 16:9. Input image is the edit target. Remove ALL text, logo, navigation labels and the cream button from this image, seamlessly reconstructing the landscape behind them. Preserve the exact composition, rocky foreground on the left, twin snowy Elbrus peaks on the upper right, sea of clouds, warm peach sunrise, mauve shadows, natural photographic texture. Image only: no text, no typography, no buttons, no UI, no logo. Keep the original framing and colors as closely as possible.
