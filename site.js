@@ -1,3 +1,23 @@
+// Фильтры каталога включаются только при доступном JavaScript.
+(() => {
+  const toolbar = document.querySelector('.tour-toolbar');
+  if (!toolbar) return;
+  const buttons = [...toolbar.querySelectorAll('[data-filter]')];
+  const cards = [...document.querySelectorAll('#tour-grid .card')];
+  const count = toolbar.querySelector('.tour-count');
+  toolbar.hidden = false;
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const category = button.dataset.filter;
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    let visible = 0;
+    cards.forEach(card => {
+      card.hidden = category !== 'all' && card.dataset.category !== category;
+      if (!card.hidden) visible++;
+    });
+    count.textContent = `Маршрутов: ${visible}`;
+  }));
+})();
+
 // Яндекс.Метрика, цели на кнопки связи и плашка про cookie
 (() => {
   const COUNTER_ID = 113659866;

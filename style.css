@@ -171,3 +171,83 @@ a[href^="tel"]{white-space:nowrap}
 
 @media(max-width:360px){.home .wordmark{font-size:34px}.home .wordmark svg{width:72px}.home .nav{gap:10px}.home .nav a{font-size:14px}.home .nav-bar{gap:10px}}
 @media(max-width:360px){.hero h1{font-size:60px}.stats b{font-size:20px}}
+
+/* Compass is a permanent part of the brand; never hide it at a breakpoint. */
+.logo{display:flex;align-items:center;gap:14px}
+.brand-compass{display:block;width:76px;height:auto;flex:none;object-fit:contain}
+
+/* Soft surfaces and topographic lines continue the mountain theme below the hero. */
+::selection{background:#d9e2d1;color:#28392e}
+.intro{position:relative;isolation:isolate;overflow:hidden}
+.intro::before{content:"";position:absolute;z-index:-1;left:-180px;top:10px;width:580px;height:520px;opacity:.5;border-radius:48%;background:repeating-radial-gradient(ellipse at 38% 48%,transparent 0 25px,#b6c1ac40 26px 27px,transparent 28px 48px);transform:rotate(-25deg);pointer-events:none}
+.intro-layout>.eyebrow{max-width:230px}
+.stats ul{background:#edf0e7;border:1px solid #dfe4d5;border-radius:20px;padding:32px}
+.stats li+li{border-color:#d0d9c7}
+.stats b{color:#405344}
+.grid{gap:28px}
+.card{background:var(--card);border:1px solid #e8e4da;border-radius:20px;padding:8px;box-shadow:0 4px 16px #333b2a04;transition:border-color .25s,box-shadow .3s,transform .3s}
+.card-media{border-radius:14px}
+.card-body{padding:22px 18px 18px}
+.card-foot{padding-top:18px;margin-top:auto;border-top:1px solid #eeebe3}
+.more{border:1px solid #dce2d3;border-radius:999px;background:#edf1e8;color:#405344;padding:8px 14px;transition:background .2s,color .2s}
+.card:hover .more{border-color:#405344;background:#405344;color:#fff}
+.badge-price{background:#fffdf5f5;box-shadow:0 3px 14px #20281c14}
+.tour-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 0 32px}
+.tour-filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-button{border:1px solid #dadfd2;border-radius:999px;background:transparent;color:#59634f;font:500 14px/1.3 var(--font-body);padding:12px 18px;min-height:44px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.filter-button:hover{background:#e8eddf}
+.filter-button[aria-pressed="true"]{background:#405344;border-color:#405344;color:#fffdf5}
+.tour-count{white-space:nowrap;color:var(--muted);font-size:14px}
+[hidden]{display:none!important}
+.note-strip{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:30px 36px;background:#edf0e7;border:1px solid #dce3d3;border-radius:20px;text-align:left}
+.note-strip .eyebrow{color:#596a50;font-size:12px;margin-bottom:12px}
+.note-strip h3{color:#354735;font-size:30px;margin-bottom:10px}
+.note-strip p{font-size:16px}
+.note-strip .btn{flex:none}
+.info-card{padding:26px;background:#fffdf8;border:1px solid #e8e4da;border-radius:20px}
+.icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#edf1e7;color:#617254;margin-bottom:22px}
+.info-card h3{font-size:26px}
+.band{position:relative;isolation:isolate;overflow:hidden;background:#e8ede2}
+.band::after{content:"";position:absolute;z-index:-1;right:-140px;top:-180px;width:740px;height:740px;border-radius:50%;background:repeating-radial-gradient(ellipse,transparent 0 38px,#849a7520 39px 40px,transparent 41px 65px);pointer-events:none}
+.steps{gap:20px}
+.steps li{background:#ffffff80;border:1px solid #d8e0d0;border-radius:18px;padding:26px}
+.steps li::before{background:#405344;color:var(--cream);border:0;width:38px;height:38px}
+.faq{border:0;display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid #e4e3d8;border-radius:16px;transition:background .2s,border-color .2s}
+.faq summary{padding:24px 28px}
+.faq summary::after{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:#edf1e7;color:#506346;font-size:25px}
+.faq details[open]{background:#edf1e7;border-color:#cdd8c2}
+.faq details p{padding:0 72px 28px 28px}
+.contact-card{padding:30px;border:1px solid #b5c5a92e;background:#ffffff04;border-radius:20px;transition:background .25s,border-color .25s}
+.contact-card:hover{background:#ffffff08;border-color:#b5c5a95e}
+.tour-hero{background:linear-gradient(115deg,#edf0e6,#f3efe5)}
+.facts li{padding-left:18px;border-left:2px solid #c1ceb5}
+.book-card{border:1px solid #d8dfce;border-radius:22px;background:#fffdf8;box-shadow:0 12px 40px #34412b0a}
+.booking-label{display:block;margin-bottom:22px;color:#667755;font-size:12px;text-transform:uppercase;letter-spacing:.14em}
+.book-card .price-big{padding-bottom:20px;border-bottom:1px solid #e2e7da}
+.book-card .alt{display:grid;gap:7px;overflow-wrap:anywhere}
+.book-card .alt a{width:fit-content;max-width:100%}
+.book-card .alt a:last-child{font-size:13px}
+.sights li{padding:16px 18px;border:1px solid #e0e5d7;background:#f0f3eb;border-radius:12px}
+.btn-primary{background:#405344}
+.btn-primary:hover{background:#2e4033}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.card:hover{transform:translateY(-5px);border-color:#cbd5bf;box-shadow:0 16px 36px #35472b12}}
+@media(max-width:1100px){.brand-compass{width:64px}.logo{gap:10px}.info-card{padding:24px}.card-body{padding:20px 14px 14px}.tour-toolbar{align-items:flex-start;flex-direction:column;gap:14px}}
+@media(max-width:800px){.brand-compass{width:58px}.stats ul{padding:28px 20px}.stats li+li{padding-left:16px}.stats b{font-size:26px}.contact-card{padding:24px}.phone{font-size:26px}.note-strip{align-items:flex-start;flex-direction:column;padding:28px}.intro::before{opacity:.3;left:auto;right:-300px}}
+@media(max-width:560px){
+  .brand-compass{width:54px}.logo{gap:10px}
+  .home .nav-bar{flex-wrap:wrap;padding-top:16px;padding-bottom:16px;gap:20px}
+  .home .nav{order:3;flex:1 0 100%;justify-content:space-between;gap:16px;padding-top:14px;border-top:1px solid #fff3df40}
+  .home .nav a{font-size:18px}.home .wordmark{font-size:38px}
+  .home .wordmark svg{width:82px}
+  .stats ul{padding:24px 16px;gap:24px 12px}.stats b{font-size:24px}.stats span{font-size:12px}
+  .stats li+li{padding-left:12px}.stats li:nth-child(3){padding-left:0}
+  .tour-toolbar{margin-bottom:24px}.filter-button{padding:11px 14px;font-size:14px}.tour-filters{gap:8px}
+  .card-body{padding:20px 14px 16px}.card h3{font-size:28px}.card-foot{gap:12px}
+  .info-grid{gap:14px}.info-card{padding:24px}.steps{gap:16px}
+  .steps li{padding:22px;grid-template-columns:38px minmax(0,1fr);gap:0 16px}
+  .faq summary{padding:20px;font-size:16px}.faq details p{padding:0 20px 24px}
+  .contact-card{padding:24px 20px}.phone{font-size:28px}.contact-grid{gap:16px}
+  .book-card{padding:24px}.facts li{padding-left:14px}
+}
+@media(max-width:360px){.stats b{font-size:20px}.stats ul{padding:22px 12px}.stats li+li{padding-left:10px}.stats span{font-size:12px}.phone{font-size:25px}.card-foot{align-items:flex-start;flex-direction:column}}
